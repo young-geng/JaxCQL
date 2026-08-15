@@ -1,3 +1,5 @@
+
+
 # JaxCQL
 A simple and modular implementation of the [Conservative Q Learning](https://arxiv.org/abs/2006.04779)
 and [Soft Actor Critic](https://arxiv.org/abs/1812.05905) algorithm in Jax and Flax.
@@ -26,7 +28,7 @@ python -m JaxCQL.sac_main \
     --env 'HalfCheetah-v2' \
     --logging.output_dir './experiment_output'
 ```
-All available command options can be seen in JaxCQL/conservative\_sac_main.py and JaxCQL/conservative_sac.py.
+All available command options can be seen in JaxCQL/sac_main.py and JaxCQL/sac.py.
 
 
 You can run CQL experiments using the following command:
@@ -36,7 +38,7 @@ python -m JaxCQL.conservative_sac_main \
     --logging.output_dir './experiment_output'
 ```
 
-All available command options can be seen in JaxCQL/sac_main.py and JaxCQL/sac.py.
+All available command options can be seen in JaxCQL/conservative_sac_main.py and JaxCQL/conservative_sac.py.
 
 
 ## Visualize Experiments
